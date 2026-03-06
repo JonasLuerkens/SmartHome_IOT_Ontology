@@ -1,0 +1,987 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology/"
+     xml:base="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:SmartHome_Ontology="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology">
+        <rdfs:comment xml:lang="en">This is an ontology on Smart Home and IOT.</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#contains -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#contains">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isLocatedIn"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#controlsState -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#controlsState">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isControlledBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#detects -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#detects">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isDetectedBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasAccessTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasAccessTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isAccessibleBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPart -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPart">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isPartOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isAccessibleBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isAccessibleBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isAdjacentTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isAdjacentTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isControlledBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isControlledBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isDetectedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isDetectedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isLocatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isLocatedIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isManagedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isManagedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#manages"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isMeasuredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isMeasuredBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#measures"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isOwnedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isOwnedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#owns"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isPartOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isPartOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSpatialRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isUsedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isUsedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#usesProtocol"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#manages -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#manages">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#measures -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#measures">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPhysicalRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#owns -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#owns">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUserRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#receivesDataFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#receivesDataFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#sendsDataTo"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#sendsDataTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#sendsDataTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#usesProtocol -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#usesProtocol">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSystemRelation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasBatteryLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasBatteryLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasErrorState -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasErrorState">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasFirmwareVersion -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasFirmwareVersion">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasIPAddress -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasIPAddress">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasLastUpdate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasLastUpdate">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasMacAddress -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasMacAddress">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasManufacturer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasManufacturer">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasMeasurementValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasMeasurementValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasModelName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasModelName">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPortNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPortNumber">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPowerConsumption -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasPowerConsumption">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSerialNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSerialNumber">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSignalStrength -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasSignalStrength">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTargetValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTargetValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasTechnicalData"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasUnit">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasRuntimeData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isOnline -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#isOnline">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasNetworkData"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Administrator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Administrator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Appliance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Appliance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bathroom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bathroom">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bluetooth -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bluetooth">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Building">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#hasMacAddress"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Floor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Floor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Guest -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Guest">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Humidity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Humidity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HumiditySensor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HumiditySensor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Illuminance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Illuminance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LightFixture -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LightFixture">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LockState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LockState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#MotionSensor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#MotionSensor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerConsumption -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerConsumption">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Refrigerator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Refrigerator">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Appliance"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WashingMachine"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Resident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Resident">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#measures"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLock -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLock">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmokeDetector -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmokeDetector">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#State"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temperature -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temperature">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Measurement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TemperatureSensor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TemperatureSensor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#User"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WashingMachine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WashingMachine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Appliance"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#CommunicationProtocol"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Guest_Bernd -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Guest_Bernd">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Guest"/>
+        <SmartHome_Ontology:hasAccessTo rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartFridge_Kitchen"/>
+        <SmartHome_Ontology:hasAccessTo rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLight_Bedroom"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HomeBridge_Hub -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HomeBridge_Hub">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+        <SmartHome_Ontology:manages rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TempSensor_LivingRoom"/>
+        <SmartHome_Ontology:hasMacAddress>00:1A:2B:3C:4D</SmartHome_Ontology:hasMacAddress>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen"/>
+        <SmartHome_Ontology:isAdjacentTo rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState_LightOn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState_LightOn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve_LivingRoom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve_LivingRoom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Resident_Jonas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Resident_Jonas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Resident"/>
+        <SmartHome_Ontology:owns rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HomeBridge_Hub"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartFridge_Kitchen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartFridge_Kitchen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Refrigerator"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen_1"/>
+        <SmartHome_Ontology:usesProtocol rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi_HomeNetwork"/>
+        <SmartHome_Ontology:hasManufacturer>Samsung</SmartHome_Ontology:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLight_Bedroom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLight_Bedroom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LightFixture"/>
+        <SmartHome_Ontology:controlsState rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerState_LightOn"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug_TV -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug_TV">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1"/>
+        <SmartHome_Ontology:isManagedBy rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#HomeBridge_Hub"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmokeSensor_Kitchen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmokeSensor_Kitchen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmokeDetector"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen_1"/>
+        <SmartHome_Ontology:hasBatteryLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</SmartHome_Ontology:hasBatteryLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TempSensor_LivingRoom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TempSensor_LivingRoom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#TemperatureSensor"/>
+        <SmartHome_Ontology:isLocatedIn rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom_1"/>
+        <SmartHome_Ontology:measures rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temp_21_5_Degrees"/>
+        <SmartHome_Ontology:hasBatteryLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</SmartHome_Ontology:hasBatteryLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temp_21_5_Degrees -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temp_21_5_Degrees">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temperature"/>
+        <SmartHome_Ontology:hasMeasurementValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">21.5</SmartHome_Ontology:hasMeasurementValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi_HomeNetwork -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi_HomeNetwork">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#WiFi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Actuator"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Appliance"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Controller"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Sensor"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bathroom"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Bedroom"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Kitchen"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LivingRoom"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Building"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Floor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Room"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Humidity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Illuminance"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#PowerConsumption"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#Temperature"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#LightFixture"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#RadiatorValve"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartLock"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jonaslue/ontologies/2026/1/SmartHome_Ontology#SmartPlug"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
